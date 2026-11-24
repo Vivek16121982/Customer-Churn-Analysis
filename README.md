@@ -1,0 +1,5 @@
+![Churn Distribution](screenshots\churn_distribution.png)
+![Churn Distribution](screenshots\churn_by_contract.png)
+![Churn Distribution](screenshots\churn_by_service.png)
+![Churn Distribution](screenshots\correlation_heatmap.png)
+![Churn Distribution](screenshots\monthly_charges_distribution.png)
